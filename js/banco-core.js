@@ -1,7 +1,7 @@
 // Núcleo del banco: se carga antes que los ficheros de preguntas
 (function () {
   // Opciones «meta» que van siempre al final: «Ninguna de las anteriores», «Todas son correctas», «Marca ésta si…»
-  var META = /^(marca (é|e)sta si .*|(todas|todos|ninguna|ninguno)( de)?( las| los)?( anteriores| respuestas anteriores| otras)?( son| es)?( correctas?| ciertas?| verdaderas?| falsas?| incorrectas?)?\.?)$/i;
+  var META = /^(marca (é|e)sta si .*|(todas|todos|ninguna|ninguno)( de)?( las| los)?( anteriores| respuestas anteriores| otras)?( son| es)?( correctas?| ciertas?| verdaderas?| falsas?| incorrectas?| válidas?)?\.?)$/i;
   var cnt = {};
   window.B = {
     preguntas: [],
